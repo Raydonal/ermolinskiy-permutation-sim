@@ -187,11 +187,14 @@ Rscript run_all.R --no-sim   # figures, tables and numbers from the shipped CSV 
     <tr><td>Skewness and kurtosis of <i>d</i></td><td><code>sim/shape_d.R</code></td><td><code>results/shape_d.csv</code></td></tr>
     <tr><td>Checks of the implementations</td><td><code>checks/validate.R</code></td><td><code>checks/validate_results.txt</code></td></tr>
     <tr><td>Numbers quoted in the article</td><td><code>sim/numbers.R</code></td><td><code>results/numbers.csv</code></td></tr>
+    <tr><td>Check of the article against those numbers</td><td><code>checks/check_numbers.R</code></td><td><code>checks/check_numbers_results.txt</code></td></tr>
   </tbody>
 </table>
 <p class="note">
   The focal test, <code>src/ermolinskiy_permu_test_SD.cpp</code>, is <code>src/permu_test_SD.cpp</code>
   of the stests package (commit fcdd3bf), identical except for indentation in two lines.
+  <code>checks/check_numbers.R</code> reads the LaTeX sections of the article from
+  <code>../latex/sections</code>; <code>run_all.R</code> calls it only when that folder exists.
 </p>
 
 <h2>References</h2>

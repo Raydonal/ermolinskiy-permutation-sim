@@ -57,6 +57,8 @@ mechanism or the methods, before a full run.
     sim/tables.R          four LaTeX tables -> tables/
     sim/numbers.R         every number quoted in the article -> results/numbers.csv
     checks/validate.R     checks of the implementations -> checks/validate_results.txt
+    checks/check_numbers.R  checks every entry of results/numbers.csv against the LaTeX sections of the
+                          article (../latex/sections); run_all.R calls it only when ../latex exists
     results/              summary files; run_log_v3.txt is the log of the simulation run
 
 | Output | Script | File |
@@ -68,6 +70,8 @@ mechanism or the methods, before a full run.
 | robustness design | `sim/tables.R`, `sim/figures.R` | `results/summary.csv`, `tables/tab_robust.tex`, figure 5 |
 | agreement of KH and Yuen with the paired t | `sim/summarise.R` | `results/pdiff.csv` |
 | skewness and kurtosis of d | `sim/shape_d.R` | `results/shape_d.csv` |
+| numbers quoted in the article | `sim/numbers.R` | `results/numbers.csv` |
+| check of the article against those numbers | `checks/check_numbers.R` | `checks/check_numbers_results.txt` |
 
 ## References
 

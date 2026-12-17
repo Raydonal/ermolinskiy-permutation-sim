@@ -39,7 +39,7 @@ theme_set(theme_bw(base_size = 9) + theme(
   panel.grid.major = element_line(linewidth = .25, colour = "grey92"),
   strip.background = element_rect(fill = "grey96", colour = NA),
   strip.text = element_text(face = "bold", size = 8),
-  legend.position = "bottom", legend.key.height = unit(8, "pt"),
+  legend.position = "bottom", legend.location = "plot", legend.key.height = unit(8, "pt"),
   legend.margin = margin(t = -4)))
 save_fig <- function(name, p, w, h) {
   dir.create("figures", showWarnings = FALSE)
