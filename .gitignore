@@ -1,0 +1,6 @@
+results/cells/
+.Rhistory
+.RData
+.Rproj.user/
+*.o
+*.so

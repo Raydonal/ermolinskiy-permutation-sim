@@ -1,0 +1,26 @@
+\begin{table}[tp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.12}
+\caption{The 13 procedures. SD: takes the reported per-value SDs as input. ms: mean time per call at $n=10$ on one core. Notation as in Table~\ref{tab:notation}; $\varepsilon_i\in\{-1,1\}$ is a sign flip and $\kappa_i\in\{-1,0,1\}$ a three-point perturbation index.}\label{tab:methods}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.2cm}>{\centering\arraybackslash}p{0.5cm}>{\raggedright\arraybackslash}p{6.1cm}>{\raggedright\arraybackslash}p{2.4cm}>{\raggedright\arraybackslash}p{2.3cm}>{\raggedleft\arraybackslash}p{0.6cm}@{}}
+\toprule Procedure & SD & Statistic / decision rule & Reference & Source & ms\\ \midrule
+\multicolumn{6}{@{}l}{\textbf{Propagate the reported SD into the analysis}}\\
+Ermolinskiy (focal) & yes & $T=\frac{100}{n}\sum_i\frac{d_i}{x_i}$; null values $T^{*}=\frac{100}{n}\sum_i\varepsilon_i\frac{(y_i+\kappa^{y}_i\hat s_{\mathrm{post},i})-(x_i+\kappa^{x}_i\hat s_{\mathrm{pre},i})}{x_i+\kappa^{x}_i\hat s_{\mathrm{pre},i}}$ & all $18^{n}$ $(\kappa^{x},\kappa^{y},\varepsilon)$; sampled for $n\ge6$ & \citealp{ermolinskiy2024} & 5.4 \\
+MC error propagation & yes & as focal, with $x^{*}_i\sim N(x_i,\hat s^2_{\mathrm{pre},i})$, $y^{*}_i\sim N(y_i,\hat s^2_{\mathrm{post},i})$; observed $T$ unperturbed & 2000 draws & \citealp{jcgm101} & 2.8 \\
+Symmetric propagation & yes & draw $d^{(b)}_i=y^{*}_i-x^{*}_i$, $b=1..B$; $p^{(b)}$ = sign-flip $p$ on $d^{(b)}$; randomized rule rejects w.p.\ $\pi_\alpha=B^{-1}\sum_b\mathbb 1(p^{(b)}\le\alpha)$; median rule rejects if $\mathrm{med}_b\,p^{(b)}\le\alpha$ & $B=200$; $2^{n}$ flips ($n\le12$) & this paper; \citealp{geyer2005} & 5.7 \\
+\multicolumn{6}{@{}l}{\textbf{Ignore the reported SD}}\\
+Paired $t$ & no & $t=\bar d/(s_d/\sqrt n)$ & $t_{n-1}$ & Student & 0.01 \\
+Sign-flip permutation & no & $\bar d$; $T^{*}=n^{-1}\sum_i\varepsilon_i d_i$ & all $2^{n}$ flips ($n\le12$) & \citealp{good2005} & 0.05 \\
+Wilcoxon, exact & no & $W=\sum_i\mathbb 1(d_i>0)R_i$ & exact; floor $2/2^{n}$ & \citealp{wilcoxon1945} & 0.02 \\
+Wilcoxon, mid-$p$ & no & $2\min\{\Pr(W\le w)-\tfrac12\Pr(W=w),\ \Pr(W\ge w)-\tfrac12\Pr(W=w)\}$ & exact; floor $1/2^{n}$ & \citealp{lancaster1961} & 0.02 \\
+Yuen, 20\% trim & no & $(\bar x_{\mathrm t}-\bar y_{\mathrm t})/\sqrt{(q_x+q_y-2q_{xy})/\{h(h-1)\}}$; $q$ Winsorized (co)variances $\times(n-1)$ & $t_{h-1}$ & \citealp{yuen1974,mair2020} & 0.19 \\
+Percentile bootstrap & no & $A=B^{-1}\sum_b\mathbb 1(\bar d^{*}_{\mathrm t,b}>0)$; $p=2\min(A,1-A)$ & $B=599$ & \citealp{wilcox2022} & 0.12 \\
+\multicolumn{6}{@{}l}{\textbf{Use the reported SD as a known variance (each subject a ``study'')}}\\
+Fixed effect & yes & $w_i=1/v_i$; $z=\hat\delta\sqrt{\sum_i w_i}$, $\hat\delta=\sum_i w_id_i/\sum_i w_i$ & $N(0,1)$ & \citealp{hedges1985} & 0.00 \\
+Random effects, DL & yes & $\hat\tau^2_{d}=\max\{0,(Q-n+1)/C\}$; $w_i=1/(v_i+\hat\tau^2_{d})$; $z$ as above & $N(0,1)$ & \citealp{dersimonian1986} & 0.01 \\
+Random effects, KH & yes & as DL; $\widehat{\mathrm{se}}^2=\sum_i w_i(d_i-\hat\delta)^2/\{(n-1)\sum_i w_i\}$ & $t_{n-1}$ & \citealp{knapp2003} & 0.01 \\
+KH, restricted bootstrap & yes & KH $t$; null model $d^{*}_i\sim N(0,v_i+\tilde\tau^2_{d})$, $\tilde\tau^2_{d}=\max\{0,(\sum_i w_id_i^2-n)/\sum_i w_i\}$ (fitted under $H_0$) & $B=499$ & this paper; cf.\ \citealp{cavaliere2022} & 0.64 \\
+\bottomrule
+\end{tabular}
+\end{table}

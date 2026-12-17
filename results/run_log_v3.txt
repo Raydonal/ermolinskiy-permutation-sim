@@ -1,0 +1,120 @@
+104 cells to run (0 already done), N_SIM = 5000, 4 cores
+core  20  n=20 s/tau=2.0 delta=0 baseline        320s 
+core  10  n=20 s/tau=0.5 delta=0 baseline        327s 
+core  15  n=20 s/tau=1.0 delta=0 baseline        331s 
+core   5  n=20 s/tau=0.1 delta=0 baseline        333s 
+core  30  n=20 s/tau=0.5 delta=4 baseline        284s 
+core  40  n=20 s/tau=2.0 delta=4 baseline        280s 
+core  35  n=20 s/tau=1.0 delta=4 baseline        289s 
+core  25  n=20 s/tau=0.1 delta=4 baseline        301s 
+core  45  n=20 s/tau=0.1 delta=8 baseline        320s 
+core  50  n=20 s/tau=0.5 delta=8 baseline        319s 
+core  60  n=20 s/tau=2.0 delta=8 baseline        314s 
+core  55  n=20 s/tau=1.0 delta=8 baseline        324s 
+robust   6  n=10 s/tau=1.0 delta=0 sd_under        120s 
+robust   2  n=10 s/tau=1.0 delta=0 baseline        125s 
+robust   4  n=10 s/tau=1.0 delta=8 baseline        128s 
+robust   8  n=10 s/tau=1.0 delta=8 sd_under        118s 
+robust  12  n=10 s/tau=1.0 delta=8 sd_over         134s 
+robust  10  n=10 s/tau=1.0 delta=0 sd_over         138s 
+robust  14  n=10 s/tau=1.0 delta=0 sd_hetero       135s 
+robust  16  n=10 s/tau=1.0 delta=8 sd_hetero       139s 
+robust  20  n=10 s/tau=1.0 delta=8 diff_var        121s 
+robust  18  n=10 s/tau=1.0 delta=0 diff_var        126s 
+robust  22  n=10 s/tau=1.0 delta=0 diff_var_skew   129s 
+robust  24  n=10 s/tau=1.0 delta=8 diff_var_skew   124s 
+robust  26  n=10 s/tau=1.0 delta=0 cluster_level   124s 
+robust  28  n=10 s/tau=1.0 delta=8 cluster_level   125s 
+robust  30  n=10 s/tau=1.0 delta=0 cluster_change  132s 
+robust  32  n=10 s/tau=1.0 delta=8 cluster_change  132s 
+robust  34  n=10 s/tau=1.0 delta=0 latent_skew     127s 
+robust  36  n=10 s/tau=1.0 delta=8 latent_skew     131s 
+robust  38  n=10 s/tau=1.0 delta=0 latent_heavy    129s 
+robust  40  n=10 s/tau=1.0 delta=8 latent_heavy    133s 
+robust  42  n=10 s/tau=1.0 delta=0 near_zero       124s 
+robust  44  n=10 s/tau=1.0 delta=8 near_zero       124s 
+core   4  n=10 s/tau=0.1 delta=0 baseline        132s 
+core   9  n=10 s/tau=0.5 delta=0 baseline        130s 
+core  14  n=10 s/tau=1.0 delta=0 baseline        125s 
+core  19  n=10 s/tau=2.0 delta=0 baseline        127s 
+core  24  n=10 s/tau=0.1 delta=4 baseline        124s 
+core  29  n=10 s/tau=0.5 delta=4 baseline        127s 
+core  34  n=10 s/tau=1.0 delta=4 baseline        119s 
+core  39  n=10 s/tau=2.0 delta=4 baseline        122s 
+core  44  n=10 s/tau=0.1 delta=8 baseline        128s 
+core  49  n=10 s/tau=0.5 delta=8 baseline        130s 
+core   3  n= 6 s/tau=0.1 delta=0 baseline        41s 
+core   8  n= 6 s/tau=0.5 delta=0 baseline        42s 
+core  13  n= 6 s/tau=1.0 delta=0 baseline        40s 
+core  54  n=10 s/tau=1.0 delta=8 baseline        126s 
+core  18  n= 6 s/tau=2.0 delta=0 baseline        44s 
+core  59  n=10 s/tau=2.0 delta=8 baseline        121s 
+core  23  n= 6 s/tau=0.1 delta=4 baseline        39s 
+core  28  n= 6 s/tau=0.5 delta=4 baseline        37s 
+core  33  n= 6 s/tau=1.0 delta=4 baseline        36s 
+core  38  n= 6 s/tau=2.0 delta=4 baseline        38s 
+core  43  n= 6 s/tau=0.1 delta=8 baseline        38s 
+core  48  n= 6 s/tau=0.5 delta=8 baseline        40s 
+core  53  n= 6 s/tau=1.0 delta=8 baseline        40s 
+core  58  n= 6 s/tau=2.0 delta=8 baseline        41s 
+robust   5  n= 5 s/tau=1.0 delta=0 sd_under        90s 
+robust   1  n= 5 s/tau=1.0 delta=0 baseline        102s 
+robust   7  n= 5 s/tau=1.0 delta=8 sd_under        86s 
+robust   3  n= 5 s/tau=1.0 delta=8 baseline        98s 
+robust  15  n= 5 s/tau=1.0 delta=8 sd_hetero       85s 
+robust  13  n= 5 s/tau=1.0 delta=0 sd_hetero       90s 
+robust   9  n= 5 s/tau=1.0 delta=0 sd_over         104s 
+robust  11  n= 5 s/tau=1.0 delta=8 sd_over         104s 
+robust  19  n= 5 s/tau=1.0 delta=8 diff_var        101s 
+robust  17  n= 5 s/tau=1.0 delta=0 diff_var        105s 
+robust  23  n= 5 s/tau=1.0 delta=8 diff_var_skew   105s 
+robust  21  n= 5 s/tau=1.0 delta=0 diff_var_skew   107s 
+robust  27  n= 5 s/tau=1.0 delta=8 cluster_level   93s 
+robust  25  n= 5 s/tau=1.0 delta=0 cluster_level   98s 
+robust  31  n= 5 s/tau=1.0 delta=8 cluster_change  89s 
+robust  29  n= 5 s/tau=1.0 delta=0 cluster_change  91s 
+robust  35  n= 5 s/tau=1.0 delta=8 latent_skew     96s 
+robust  33  n= 5 s/tau=1.0 delta=0 latent_skew     101s 
+robust  39  n= 5 s/tau=1.0 delta=8 latent_heavy    96s 
+robust  37  n= 5 s/tau=1.0 delta=0 latent_heavy    102s 
+robust  43  n= 5 s/tau=1.0 delta=8 near_zero       82s 
+robust  41  n= 5 s/tau=1.0 delta=0 near_zero       83s 
+core   2  n= 5 s/tau=0.1 delta=0 baseline        79s 
+core   7  n= 5 s/tau=0.5 delta=0 baseline        93s 
+core  22  n= 5 s/tau=0.1 delta=4 baseline        77s 
+core  12  n= 5 s/tau=1.0 delta=0 baseline        98s 
+core  17  n= 5 s/tau=2.0 delta=0 baseline        98s 
+core  27  n= 5 s/tau=0.5 delta=4 baseline        92s 
+core  42  n= 5 s/tau=0.1 delta=8 baseline        75s 
+core  32  n= 5 s/tau=1.0 delta=4 baseline        97s 
+core  37  n= 5 s/tau=2.0 delta=4 baseline        97s 
+core  47  n= 5 s/tau=0.5 delta=8 baseline        86s 
+core   1  n= 4 s/tau=0.1 delta=0 baseline        16s 
+core   6  n= 4 s/tau=0.5 delta=0 baseline        17s 
+core  11  n= 4 s/tau=1.0 delta=0 baseline        18s 
+core  16  n= 4 s/tau=2.0 delta=0 baseline        17s 
+core  21  n= 4 s/tau=0.1 delta=4 baseline        16s 
+core  26  n= 4 s/tau=0.5 delta=4 baseline        17s 
+core  31  n= 4 s/tau=1.0 delta=4 baseline        17s 
+core  52  n= 5 s/tau=1.0 delta=8 baseline        97s 
+core  36  n= 4 s/tau=2.0 delta=4 baseline        18s 
+core  41  n= 4 s/tau=0.1 delta=8 baseline        17s 
+core  57  n= 5 s/tau=2.0 delta=8 baseline        100s 
+core  46  n= 4 s/tau=0.5 delta=8 baseline        17s 
+core  51  n= 4 s/tau=1.0 delta=8 baseline        18s 
+core  56  n= 4 s/tau=2.0 delta=8 baseline        17s 
+Finished 104 cells in 50.0 min; 0 errors
+
+real	50m8.793s
+user	155m17.368s
+sys	25m26.130s
+8 cells to run (44 already done), N_SIM = 5000, 4 cores
+robust  48  n=10 s/tau=0.1 delta=8 latent_skew_lo  80s 
+robust  52  n=10 s/tau=0.1 delta=8 latent_heavy_lo 80s 
+robust  50  n=10 s/tau=0.1 delta=0 latent_heavy_lo 81s 
+robust  46  n=10 s/tau=0.1 delta=0 latent_skew_lo  81s 
+robust  51  n= 5 s/tau=0.1 delta=8 latent_heavy_lo 74s 
+robust  47  n= 5 s/tau=0.1 delta=8 latent_skew_lo  75s 
+robust  45  n= 5 s/tau=0.1 delta=0 latent_skew_lo  79s 
+robust  49  n= 5 s/tau=0.1 delta=0 latent_heavy_lo 79s 
+Finished 8 cells in 2.7 min; 0 errors

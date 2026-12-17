@@ -1,0 +1,28 @@
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \multicolumn{4}{c}{Type I error, $\delta=0$ (20 cells)} & \multicolumn{2}{c}{Power, $\alpha=.05$}\\
+\cmidrule(lr){2-5}\cmidrule(l){6-7}
+Procedure & mean & [min, max] & robust & robust & $\delta=4$ & $\delta=8$\\
+ & \multicolumn{2}{c}{$\alpha=.05$} & $\alpha=.05$ & $\alpha=.01$ & & \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Propagate the SD}}\\
+Ermolinskiy (focal) & .013 & [.000, .048] & 4 & 2 & .074 & .207 \\
+MC error propagation & .010 & [.000, .048] & 4 & 2 & .065 & .187 \\
+Symmetric, randomized & .026 & [.000, .051] & 12 & 8 & .082 & .201 \\
+Symmetric, median $p$ & .009 & [.000, .045] & 3 & 2 & .060 & .179 \\
+\addlinespace[2pt]
+\multicolumn{7}{@{}l}{\emph{Ignore the SD}}\\
+Paired $t$ & .050 & [.045, .055] & 20 & 20 & .133 & .322 \\
+Sign-flip & .026 & [.000, .054] & 12 & 8 & .094 & .238 \\
+Wilcoxon, exact & .026 & [.000, .053] & 12 & 8 & .091 & .234 \\
+Wilcoxon, mid-$p$ & .045 & [.000, .068] & 16 & 8 & .122 & .298 \\
+Yuen & .041 & [.032, .052] & 20 & 17 & .095 & .237 \\
+Percentile bootstrap & .102 & [.052, .202] & 8 & 3 & .200 & .422 \\
+\addlinespace[2pt]
+\multicolumn{7}{@{}l}{\emph{Inverse variance}}\\
+Fixed effect & .285 & [.059, .765] & 5 & 3 & .395 & .566 \\
+Random effects, DL & .073 & [.041, .140] & 14 & 7 & .183 & .408 \\
+Random effects, KH & .050 & [.045, .055] & 20 & 20 & .133 & .322 \\
+KH, restricted bootstrap & .050 & [.046, .054] & 20 & 20 & .133 & .321 \\
+\bottomrule
+\end{tabular}

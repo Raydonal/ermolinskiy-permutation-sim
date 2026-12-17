@@ -1,0 +1,14 @@
+PASS  Ermolinskiy example 1: p = 0.1874809 over 104976 grid points (paper: 0.1874809)
+PASS  Ermolinskiy example 2: p = 0.0454 (paper: 0.045)
+PASS  paired t == t.test (max diff 5.6e-16)
+PASS  Wilcoxon == wilcox.test exact (max diff 0.0e+00)
+PASS  mid-p never exceeds the exact Wilcoxon p
+PASS  sign-flip == brute-force enumeration
+PASS  Yuen == WRS2::yuend on 2000 data sets (max diff 4.4e-15)
+PASS  FE, DL, KH == metafor::rma (max diff 4.4e-16)
+PASS  KH == paired t under homogeneous SDs (max diff 3.9e-16)
+PASS  restricted bootstrap ~ t under homogeneous SDs (r = 0.9994, mean |diff| = 0.0074)
+PASS  exact BCa vs boot::boot.ci (R = 9999): max |diff| = 0.0005
+PASS  latent 'skew' deviates: mean -0.0000, sd 1.0006
+PASS  latent 'heavy' deviates: mean 0.0004, sd 0.9972
+PASS  percentile bootstrap (C++) == R reference on 500 data sets (max diff 0.0e+00)
